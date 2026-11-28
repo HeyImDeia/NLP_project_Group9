@@ -1,0 +1,5 @@
+p,mean eligible words / spam,mean obfuscated words / spam,realized fraction
+0.0,15.74,0.0,0.0
+0.1,15.74,1.562,0.099
+0.2,15.74,3.146,0.2
+0.3,15.74,4.7,0.299

@@ -1,0 +1,6 @@
+row,M1,M2,both
+"missed spam, clean (p=0)",7.0,7.0,2.0
+"false alarms on ham, clean (p=0)",2.0,1.0,0.0
+"missed spam at p=0.3, seed 0",14.0,7.0,2.0
+"spam missed only after obfuscation, seed 0",7.0,2.0,0.0
+"missed spam at p=0.3, mean of 5 seeds",13.0,10.8,

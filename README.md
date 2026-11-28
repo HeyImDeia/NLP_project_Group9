@@ -32,8 +32,10 @@ full tables, error analysis and a near-duplicate sensitivity check.
    the saved models are available without any upload.
 3. Scroll to **Try it**, type a message in the form on the right of the cell and run the cell. Empty input
    shows a prompt instead of a prediction.
-4. Fresh-session check: **Runtime > Disconnect and delete runtime**, then **Run all** again. All CSV files in
-   `outputs/` are reproduced exactly; `outputs/run_record.json` lists a SHA-256 hash for each of them.
+4. Fresh-session check: **Runtime > Disconnect and delete runtime**, then **Run all** again.
+   `outputs/run_record.json` lists a SHA-256 hash for every CSV file, so two runs can be compared file by file.
+   In four fresh Colab runs, every aggregated table was byte-identical; in one run the two files with unrounded
+   per-message probabilities (`error_examples.csv`, `try_it_examples.csv`) differed slightly.
 
 Alternative: upload `sms_spam_obfuscation.ipynb` and `data/SMSSpamCollection` to Colab yourself; the loader
 also accepts the file uploaded next to the notebook.
@@ -54,7 +56,7 @@ The MiniLM weights are downloaded once from the Hugging Face Hub.
 
 | Path | Content |
 |---|---|
-| `sms_spam_obfuscation.ipynb` | the notebook, with the outputs of the reported Colab run |
+| `sms_spam_obfuscation.ipynb` | the notebook, with the outputs of the reported Google Colab run (CPU runtime) |
 | `data/SMSSpamCollection` | UCI SMS Spam Collection, unchanged (SHA-256 `7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d`); `data/readme_UCI.txt` is the original UCI readme |
 | `models/m1.joblib`, `models/m2_lr.joblib` | trained M1 pipeline and M2 classifier, loaded by the Try it cell after a restart |
 | `outputs/` | every table (CSV) and figure (PNG) of the report, plus `run_record.json` |

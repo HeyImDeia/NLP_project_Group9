@@ -1,0 +1,76 @@
+{
+  "runtime": "Google Colab",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "data_source": "local file data/SMSSpamCollection",
+  "data_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "split_sizes": {
+    "train": 3611,
+    "dev": 774,
+    "test": 774
+  },
+  "seed": 42,
+  "obfuscation_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "bootstrap_resamples": 2000,
+  "threshold": 0.5,
+  "m1_best": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "C": 1000,
+    "class_weight": null
+  },
+  "m2_best": {
+    "C": 100,
+    "class_weight": null
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_backend": "sentence-transformers 5.7.0 (PyTorch 2.14.1+cpu) on cpu",
+  "saved_models": [
+    "models/m1.joblib",
+    "models/m2_lr.joblib"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "torch": "2.14.1+cpu",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.22.1"
+  },
+  "csv_sha256": {
+    "bootstrap_gaps.csv": "415f867a0377ea245695f7b10391efe85aa6052f5d4d2adc8da0c0697093af6f",
+    "curves_with_ci.csv": "838fc7969105af68d48d8ace6b0b09845ea8952fecca865b12dff3fcd24c7b95",
+    "error_counts.csv": "0496a459229a511d1e55a6b820ac298339a83065155c34b30b1fd91808035b8a",
+    "error_examples.csv": "3e1519f1aec027331a3542547296b48e70ad8c4ea7f109f18a86ff98ce07845c",
+    "m1_grid.csv": "0f03ce4fa004fd8ae137b8842597d70f52f3a50aed13d3463f13d63c75d0392a",
+    "m2_grid.csv": "7fe47355f37320cacc61547a655a49bbe22e15faa4e7ec060bf1cd62376ad53d",
+    "main_per_seed.csv": "753e1db515140027c00e4d831344164eddd2f6125d8f92246bf8f897ad8e4d2e",
+    "main_summary.csv": "301c9582903f978baac182d835781b5345797440969ebac4daf6016068133f39",
+    "model_selection.csv": "16c56e5d0fc9564ca78c69d50031235f80ccd395866272716ca68ae9951e7de3",
+    "near_duplicate_check.csv": "c2242b24ed0470afedfacef473ed951fbfd70d76a1ecdca7245cb4304c847fc5",
+    "near_duplicate_flags.csv": "67d37a389b1a9e8d44b7c26376b514692cf6c3af8f0412b68b62748938f756f1",
+    "obfuscation_realized.csv": "1a3e736bb2354a2dbcd9d1b6ebdfacca0e17cc280f05bb9019a2e7e6d0cb36f7",
+    "operator_counts.csv": "46957fc291f82850417a5c84f28306548f7b3513d32bf5cceb3b9ff5f7426bd6",
+    "secondary_per_seed.csv": "8ce62bfe3da45d0513530a9bdbb83335cc2fef3ffd6b78bcb02bec25e3f68db9",
+    "secondary_summary.csv": "4a6d78e55070fef8666ea45670a0f58d9b2376413a317a245ccb7726930357a1",
+    "seed_check_p03.csv": "752b0194715aedb0e0370ddc4d6eee574c9951bef7eb86237d564923fd40b64e",
+    "split_table.csv": "5203d0571cb2c96c059e4ed3686e6a1ede2fb1b557ec989cadbdc1b4967372b7"
+  }
+}

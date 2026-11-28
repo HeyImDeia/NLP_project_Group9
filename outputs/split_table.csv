@@ -1,0 +1,4 @@
+split,messages,ham,spam,spam share
+train,3611,3162,449,12.4%
+dev,774,677,97,12.5%
+test,774,678,96,12.4%
