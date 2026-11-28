@@ -1,6 +1,6 @@
 # Robust SMS Spam Detection under Character-Level Obfuscation
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HeyImDeia/nlp-sms-spam-obfuscation/blob/main/sms_spam_obfuscation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HeyImDeia/NLP_project_Group9/blob/main/sms_spam_obfuscation.ipynb)
 
 ARTI 501 Natural Language Processing, Section 9MA1, Group 9 (Instructor: Dr. Mohammed Mosuily),
 Imam Abdulrahman Bin Faisal University. Project Option 1: Spam Detection.
@@ -28,7 +28,7 @@ full tables, error analysis and a near-duplicate sensitivity check.
 
 1. Click **Open in Colab** above.
 2. Choose **Runtime > Run all** (a CPU runtime is enough; the whole notebook takes a few minutes).
-   The first Setup cell clones this repository into `/content/nlp-sms-spam-obfuscation`, so the data file and
+   The first Setup cell clones this repository into `/content/NLP_project_Group9`, so the data file and
    the saved models are available without any upload.
 3. Scroll to **Try it**, type a message in the form on the right of the cell and run the cell. Empty input
    shows a prompt instead of a prediction.

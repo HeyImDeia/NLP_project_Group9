@@ -71,6 +71,8 @@
     "secondary_per_seed.csv": "8ce62bfe3da45d0513530a9bdbb83335cc2fef3ffd6b78bcb02bec25e3f68db9",
     "secondary_summary.csv": "4a6d78e55070fef8666ea45670a0f58d9b2376413a317a245ccb7726930357a1",
     "seed_check_p03.csv": "752b0194715aedb0e0370ddc4d6eee574c9951bef7eb86237d564923fd40b64e",
-    "split_table.csv": "5203d0571cb2c96c059e4ed3686e6a1ede2fb1b557ec989cadbdc1b4967372b7"
+    "split_table.csv": "5203d0571cb2c96c059e4ed3686e6a1ede2fb1b557ec989cadbdc1b4967372b7",
+    "team_examples.csv": "6cbf5ae5f3c9fe4d252cecf987c8c5b94ae6fb7b48ce516e767650b405dfd49b",
+    "try_it_examples.csv": "bac8976bb1ed277ffb5b0d4fc6e2444b69658b983d3744fe1f72491559009860"
   }
 }
