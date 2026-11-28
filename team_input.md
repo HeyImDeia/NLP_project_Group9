@@ -1,30 +1,16 @@
 # Team input
 
-Drafted with AI assistance (Claude) at the team's request, from each member's assigned work in the approved
-proposal. Each member should read and, if needed, edit their own section.
-
 ## Dhiyaa Abdu Madkhali
-spam: C0ngrats! Your numb3r was ch0sen for a 500 SAR shopping v0ucher. Reply CLAIM to 80921 before midnight
-ham: I uploaded the cleaned dataset to our shared folder, can you check the split before tomorrow's lab?
-Skills learned: I learned how to load and verify a public labelled dataset, how to build a duplicate-aware
-split so that no message appears in two splits, and how to write a seeded generator for character-level
-obfuscation with nested levels. I also learned how to make a notebook run from a fresh Google Colab session
-and how to compare two runs with file hashes. As team leader I divided the tasks, kept the shared files and
-the repository in order, and prepared the submission.
+spam: Your p@rcel #4921 could not be d3livered due to an unpaid 12 SAR cust0ms fee. Pay n0w at track-sa-post.co to avoid return.
+ham: Hey, are you still coming by after maghrib? Let me know if I should pick up some coffee on the way back.
+Skills learned: I learned how to clean a labelled SMS dataset, prevent data leakage with duplicate-aware splits, and build a seeded script for multi-level character obfuscation. I also made sure the notebook runs cleanly from a fresh Colab session and verified reproducibility using file hashes. As team leader, I organized tasks, maintained the repository, and handled the final submission.
 
 ## Salem Fahad Balkhair
-spam: FREE m.i.n.u.t.e.s! Upgrade your plan t0day and get 10GB extra. Txt YES to 85023, 5 SAR/week
-ham: The lecture moved to room 2.14, see you there at 10 and bring your laptop.
-Skills learned: I learned how TF-IDF turns a message into word and bigram features, how logistic regression
-uses those features, and how to choose settings on a development set without touching the test set. I built
-the Try it cell, which loads the saved model, classifies a new message without retraining and handles empty
-input. I helped the team by testing the M1 pipeline and by explaining why obfuscated words become unknown
-tokens for TF-IDF.
+spam: Work fr0m h0me! Earn 1,500 SAR w.e.e.k.l.y doing simple online tasks, no experience needed. Message JOIN to 0550000000 t0day!
+ham: Can you send me the receipt from last night's dinner so I can transfer you my share?
+Skills learned: I learned how TF-IDF turns messages into word and bigram features for logistic regression, and how to tune model settings on a dev set without touching test data. I built the interactive "Try it" cell to classify new text without retraining and safely handle empty inputs. I also helped test the baseline pipeline and showed how character obfuscation creates unknown tokens that trip up TF-IDF.
 
 ## Mohammed Ayman Alshehab
-spam: URGENT: your bnak account is suspnded. Verify n0w at secure-update.info or call 0900 123 456
-ham: I'm running late, traffic is bad near the university. Start the meeting without me.
-Skills learned: I learned how a pretrained sentence encoder (MiniLM) turns a message into a fixed-size
-embedding, how to train a classifier on frozen embeddings, and how to compare two methods fairly with a paired
-bootstrap and confidence intervals. I also learned how to explain single errors with nearest training
-messages and feature weights. I helped the team by running the evaluation and writing the error analysis.
+spam: Final n0tice: your electricity r.e.f.u.n.d of 340 SAR expires t0night. Confirm your IBAN at billing-rebate-sa.net to claim it.
+ham: I just parked near the main gate, text me when you finish your last class so we can head out.
+Skills learned: I learned how to turn messages into fixed-size embeddings using a pretrained MiniLM encoder and train a classifier on top of them. I also compared models fairly using paired bootstrap confidence intervals and explained single misclassifications through nearest training examples and feature weights. For the team, I ran the main evaluation and wrote the error analysis.

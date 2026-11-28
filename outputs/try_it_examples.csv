@@ -4,6 +4,6 @@ input,method,prediction,confidence,p_spam
    ,M1,empty input,,
    ,M2,empty input,,
 "Fr33 entry! W.I.N a brand new car, txt CLAIM to 81010 now",M1,Spam,0.9771383960449698,0.9771383960449698
-"Fr33 entry! W.I.N a brand new car, txt CLAIM to 81010 now",M2,Spam,0.9957333485850595,0.9957333485850595
+"Fr33 entry! W.I.N a brand new car, txt CLAIM to 81010 now",M2,Spam,0.995733660360138,0.995733660360138
 "running 10 min late, save me a seat",M1,Not spam,0.9965826228819485,0.003417377118051448
-"running 10 min late, save me a seat",M2,Not spam,0.9527209242186212,0.04727907578137877
+"running 10 min late, save me a seat",M2,Not spam,0.9527215808894343,0.04727841911056575

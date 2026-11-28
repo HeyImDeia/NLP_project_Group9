@@ -1,7 +1,7 @@
 author,label,message,P(spam) M1,P(spam) M2,M1 correct,M2 correct
-Dhiyaa Abdu Madkhali,spam,C0ngrats! Your numb3r was ch0sen for a 500 SAR shopping v0ucher. Reply CLAIM to 80921 before midnight,0.9884630389103736,0.795622640291908,True,True
-Dhiyaa Abdu Madkhali,ham,"I uploaded the cleaned dataset to our shared folder, can you check the split before tomorrow's lab?",0.0007237243158350937,0.009901689809064156,True,True
-Salem Fahad Balkhair,spam,"FREE m.i.n.u.t.e.s! Upgrade your plan t0day and get 10GB extra. Txt YES to 85023, 5 SAR/week",0.9227601399700912,0.15775847051681852,True,False
-Salem Fahad Balkhair,ham,"The lecture moved to room 2.14, see you there at 10 and bring your laptop.",0.000952383646575034,1.3317169499164391e-08,True,True
-Mohammed Ayman Alshehab,spam,URGENT: your bnak account is suspnded. Verify n0w at secure-update.info or call 0900 123 456,0.9768873117584007,0.12306078543636068,True,False
-Mohammed Ayman Alshehab,ham,"I'm running late, traffic is bad near the university. Start the meeting without me.",0.00034879811917749436,5.278821036885589e-05,True,True
+Dhiyaa Abdu Madkhali,spam,Your p@rcel #4921 could not be d3livered due to an unpaid 12 SAR cust0ms fee. Pay n0w at track-sa-post.co to avoid return.,0.11652740681772245,0.4836728009702681,False,False
+Dhiyaa Abdu Madkhali,ham,"Hey, are you still coming by after maghrib? Let me know if I should pick up some coffee on the way back.",9.422477675683205e-06,0.0006877841630532221,True,True
+Salem Fahad Balkhair,spam,"Work fr0m h0me! Earn 1,500 SAR w.e.e.k.l.y doing simple online tasks, no experience needed. Message JOIN to 0550000000 t0day!",0.05987231402786063,0.9423050876809398,False,True
+Salem Fahad Balkhair,ham,Can you send me the receipt from last night's dinner so I can transfer you my share?,2.5867499834239795e-05,6.56773906700521e-05,True,True
+Mohammed Ayman Alshehab,spam,Final n0tice: your electricity r.e.f.u.n.d of 340 SAR expires t0night. Confirm your IBAN at billing-rebate-sa.net to claim it.,0.8529183820316971,0.01629830329633831,True,False
+Mohammed Ayman Alshehab,ham,"I just parked near the main gate, text me when you finish your last class so we can head out.",0.0002092369565742174,7.0470161481312284e-06,True,True

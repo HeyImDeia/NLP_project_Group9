@@ -58,7 +58,7 @@
     "bootstrap_gaps.csv": "415f867a0377ea245695f7b10391efe85aa6052f5d4d2adc8da0c0697093af6f",
     "curves_with_ci.csv": "838fc7969105af68d48d8ace6b0b09845ea8952fecca865b12dff3fcd24c7b95",
     "error_counts.csv": "0496a459229a511d1e55a6b820ac298339a83065155c34b30b1fd91808035b8a",
-    "error_examples.csv": "3e1519f1aec027331a3542547296b48e70ad8c4ea7f109f18a86ff98ce07845c",
+    "error_examples.csv": "a1bfd36a2ee11fc659c91c9bb95be301e4210d1464b22132feb1d986aaee99a8",
     "m1_grid.csv": "0f03ce4fa004fd8ae137b8842597d70f52f3a50aed13d3463f13d63c75d0392a",
     "m2_grid.csv": "7fe47355f37320cacc61547a655a49bbe22e15faa4e7ec060bf1cd62376ad53d",
     "main_per_seed.csv": "753e1db515140027c00e4d831344164eddd2f6125d8f92246bf8f897ad8e4d2e",
@@ -72,7 +72,7 @@
     "secondary_summary.csv": "4a6d78e55070fef8666ea45670a0f58d9b2376413a317a245ccb7726930357a1",
     "seed_check_p03.csv": "752b0194715aedb0e0370ddc4d6eee574c9951bef7eb86237d564923fd40b64e",
     "split_table.csv": "5203d0571cb2c96c059e4ed3686e6a1ede2fb1b557ec989cadbdc1b4967372b7",
-    "team_examples.csv": "6cbf5ae5f3c9fe4d252cecf987c8c5b94ae6fb7b48ce516e767650b405dfd49b",
+    "team_examples.csv": "f760897488b701fae8a5be3dd2911a6e0425c480a41061a51000e7a5d8842f81",
     "try_it_examples.csv": "bac8976bb1ed277ffb5b0d4fc6e2444b69658b983d3744fe1f72491559009860"
   }
 }
